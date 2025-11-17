@@ -1,0 +1,3 @@
+C:\Users\Dell\source\repos\Game of Life\x64\Release\raylib.dll
+C:\Users\Dell\source\repos\Game of Life\x64\Release\glfw3.dll
+C:\Users\Dell\source\repos\Game of Life\Game of Life\x64\Release\Game of .BF45CD35.Up2Date
